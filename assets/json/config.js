@@ -1,7 +1,7 @@
 window.WAKATIME_CONFIG = {
-  "date": "2026-11-30",
-  "hours": 3.37,
-  "theme_name": "productive",
-  "theme_display": "充实日",
-  "updated_at": "2026-12-01T15:52:13.036Z"
+  "date": "2026-12-02",
+  "hours": 2.84,
+  "theme_name": "relaxed",
+  "theme_display": "轻松日",
+  "updated_at": "2026-12-02T21:34:12.545Z"
 };
