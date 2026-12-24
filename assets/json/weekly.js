@@ -1,21 +1,16 @@
 window.WAKATIME_WEEKLY = {
-  "updated_at": "2026-12-23T05:49:27.493Z",
+  "updated_at": "2026-12-24T05:54:00.038Z",
   "stats": {
-    "total_hours": 61.24,
-    "daily_avg": 8.75,
+    "total_hours": 54.57,
+    "daily_avg": 7.8,
     "trend": "falling",
     "max_day": {
-      "date": "2026-12-17",
-      "hours": 12.08,
-      "text": "12 hrs 4 mins"
+      "date": "2026-12-18",
+      "hours": 10.69,
+      "text": "10 hrs 41 mins"
     }
   },
   "days": [
-    {
-      "date": "2026-12-17",
-      "hours": 12.08,
-      "text": "12 hrs 4 mins"
-    },
     {
       "date": "2026-12-18",
       "hours": 10.69,
@@ -43,14 +38,19 @@ window.WAKATIME_WEEKLY = {
     },
     {
       "date": "2026-12-23",
-      "hours": 2.43,
-      "text": "2 hrs 26 mins"
+      "hours": 6.28,
+      "text": "6 hrs 16 mins"
+    },
+    {
+      "date": "2026-12-24",
+      "hours": 1.56,
+      "text": "1 hr 33 mins"
     }
   ],
   "ai": {
-    "title": "代码永动机",
-    "quote": "这周的状态像刚喝了三杯浓缩，曲线比纳斯达克还漂亮。",
-    "tarot": "🔥 The Chariot (战车)",
-    "theme_color": "#8e2de2"
+    "title": "火力全开",
+    "quote": "键盘都在喊累，但你的 Commit 还在飞。",
+    "tarot": "⚡ The Magician (魔术师)",
+    "theme_color": "#f5af19"
   }
 };
